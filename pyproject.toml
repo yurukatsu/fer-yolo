@@ -1,0 +1,11 @@
+[project]
+name = "fer-yolo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "emotiefflib[torch]>=1.1.1",
+    "opencv-python>=4.11.0.86",
+    "ultralytics>=8.3.248",
+]
